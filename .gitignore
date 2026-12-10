@@ -1,4 +1,5 @@
 .blend1
+dataset/uav_dataset/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
